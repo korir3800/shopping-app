@@ -1,0 +1,8 @@
+{
+  "name": "shopping-app",
+  "version": "1.0.0",
+  "description": "Node.js and Express shopping app with EJS views",
+  "main": "app.js",
+  "scripts": { "start": "node app.js" },
+  "dependencies": { "ejs": "^3.1.10", "express": "^4.19.2" }
+}
